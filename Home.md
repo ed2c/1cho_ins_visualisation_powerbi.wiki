@@ -6,11 +6,9 @@ Information about powerBI
 
 Information about powerBI theme files in json
 
-How to create a help overlay page in your dashboard
+# Help using power BI
 
 ## How to overlay
-
-# How to: Information overlay
 
 ![Callouts complete](https://github.com/user-attachments/assets/62b94b6b-188e-4b0d-8857-ab573f18ce53)
 
