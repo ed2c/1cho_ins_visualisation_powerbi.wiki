@@ -117,3 +117,21 @@ One thing to note is that your overlay should always be the top element in your 
 ## Bookmarks
 
 Bookmarks are a way in power BI to add extra flexibility to your visuals in your report. Bookmarks create a saved state of your selected (or all) visuals on your page which you can refer back to by the use of buttons or other objects in your report. There is a ["Guy in a Cube" video](https://www.youtube.com/watch?v=xCMqWEvSkAs) which explains the use of bookmarks perfectly.
+
+In short you can create bookmarks by going to ‘View’ in the ribbon and then click on ‘Bookmarks’:
+
+![Bookmark selection](https://github.com/user-attachments/assets/ec9c2fbc-7767-4885-be8b-59b42a156f4a)
+
+If you want to create a bookmark of the state of all your visuals on your current page as they are currently (so for instance with certain filters set and certain visuals hidden) just click on ‘Add’ in the bookmark menu:
+
+![add bookmark](https://github.com/user-attachments/assets/c282479b-d27b-46a6-9824-ccf81322a4f9)
+
+That does it! Now you created a state of ALL of your visuals.
+
+However, the most likely situation is that you want to create a saved state of only SOME of your visuals. What you have to in such a case is first select the visuals included in your bookmark and again click on 'Add' as in the step described above.
+
+Next, select your created bookmark in the bookmark menu and select ‘Selected visuals’:
+
+![Selection bookmark visuals](https://github.com/user-attachments/assets/b2fa723f-fa1a-4262-9894-606753768b27)
+
+There is also a 'Data' option already selected in this menu. This selection makes it so that the current data shown in your visuals will also be remembered. This may be what you want, however if you do not want to remember filtered values in your bookmark you can deselect ‘Data’.
