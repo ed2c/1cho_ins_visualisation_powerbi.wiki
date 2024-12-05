@@ -1,10 +1,6 @@
 Welcome to the 1cho_ins_visualisation_powerbi wiki!
 
-Information about the 1cHO inschrijvingen instellingsbestand
-
-Information about powerBI
-
-Information about powerBI theme files in json
+In this wiki information can be found on the dashboard, the datafile, and on power BI in general.
 
 # Help using this dashboard
 
