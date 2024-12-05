@@ -6,6 +6,22 @@ Information about powerBI
 
 Information about powerBI theme files in json
 
+# Help using this dashboard
+
+## Using parameters
+
+This dashboard makes use of parameters. Parameters are used to give some variability to the visuals without the need to tinker with the powerquery.
+
+### Current year parameter
+
+This parameter changes which year is considered to be the current academic year. When a new 1cHO inscrijvingen instellingsbestand is received this parameter can be set to one year later. Making it so that certain measures and visuals will now sow the newly set academic year to be the current year.
+
+### Nationaliteit 1, 2 & 3
+
+These parameters change which nationality is shown in the visuals. They are currently set on Dutch, German, and Belgian, but can be changed to fit the need of the user. In total the visuals show 5 different nationality groups: The three chosen parameter nationalities and then EEA-other and non-EEA-other. The chosen nationalities in the parameters will automatically not be included in the EEA-other and non-EEA-other categories. This is set in the powerquery.
+
+The parameters are based on the codes for the nationalities in the 1cHO file and as such you will need to know the codes used if you want to change them. The codes can be found in the dec_nationaliteiten file included in this repository. This dec file is also used in the visualisations to sow the name of the nationality instead of the code. 
+
 # Help using power BI
 
 Here you can find some tips and tricks for using power BI.
